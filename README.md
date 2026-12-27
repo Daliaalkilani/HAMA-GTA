@@ -14,11 +14,7 @@
 
 <br>
 
-[![3D Flight](https://img.shields.io/badge/3D-Flight%20Simulation-007ec6?style=for-the-badge)](https://github.com/Daliaalkilani/HAMA-GTA)
-[![Arduino Uno](https://img.shields.io/badge/Arduino-Uno-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/)
-[![Sensor MPU-6050](https://img.shields.io/badge/Sensor-MPU--6050-orange?style=for-the-badge)](#النسخة-العربية)
-[![Three.js](https://img.shields.io/badge/Engine-three.js%20r170-black?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
-[![Platform Web](https://img.shields.io/badge/Platform-Web%20(Offline)-2ea44f?style=for-the-badge)](#النسخة-العربية)
+<kbd>✈️ 3D Flight Simulation</kbd> &nbsp; <kbd>🔌 Arduino Uno</kbd> &nbsp; <kbd>🧭 MPU-6050</kbd> &nbsp; <kbd>🧊 three.js r170</kbd> &nbsp; <kbd>🌐 Offline Web</kbd>
 
 [🇸🇾 النسخة العربية](#-النسخة-العربية) • [🇬🇧 English Version](#-english-version) • [🖼️ معرض الصور](#️-معرض-صور-المشروع--project-gallery) • [🔌 التوصيل](#-التحكم-باستخدام-arduino-وmpu-6050)
 
@@ -332,10 +328,7 @@ hama-sky/
 **Eng. Dalia Alkilani · م. داليا الكيلاني**  
 *Computer Engineering Student · Robotics & Interactive Systems*
 
-[![Instagram](https://img.shields.io/badge/Instagram-@dalia.alkilani-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dalia.alkilani/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dalia%20Alkilani-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dalia-al-kilani/)
-[![GitHub](https://img.shields.io/badge/GitHub-Daliaalkilani-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Daliaalkilani)
-[![Email](https://img.shields.io/badge/Email-daliaalkelani@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:daliaalkelani@gmail.com)
+📸 [**Instagram**](https://www.instagram.com/dalia.alkilani/) &nbsp;•&nbsp; 💼 [**LinkedIn**](https://www.linkedin.com/in/dalia-al-kilani/) &nbsp;•&nbsp; 💻 [**GitHub**](https://github.com/Daliaalkilani) &nbsp;•&nbsp; ✉️ [**daliaalkelani@gmail.com**](mailto:daliaalkelani@gmail.com)
 
 <br>
 
