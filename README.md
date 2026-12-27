@@ -14,7 +14,7 @@
 
 <br>
 
-<kbd>✈️ 3D Flight Simulation</kbd> &nbsp; <kbd>🔌 Arduino Uno</kbd> &nbsp; <kbd>🧭 MPU-6050</kbd> &nbsp; <kbd>🧊 three.js r170</kbd> &nbsp; <kbd>🌐 Offline Web</kbd>
+<kbd>✈️ 3D Flight Simulation</kbd> &nbsp; <kbd>🔌 Arduino Uno</kbd> &nbsp; <kbd>🧭 MPU-6050</kbd> &nbsp; <kbd>🧊 three.js r170</kbd> &nbsp; <kbd>🌐 Offline Web</kbd> &nbsp; <kbd>©️ All Rights Reserved</kbd>
 
 [🇸🇾 النسخة العربية](#-النسخة-العربية) • [🇬🇧 English Version](#-english-version) • [🖼️ معرض الصور](#️-معرض-صور-المشروع--project-gallery) • [🔌 التوصيل](#-التحكم-باستخدام-arduino-وmpu-6050)
 
@@ -318,6 +318,16 @@ hama-sky/
 | **Arduino Uno & MPU-6050** | Physical gyroscope controller |
 | **Web Serial API** | Browser-to-Arduino serial communication |
 | **[Cairo Font](https://fonts.google.com/specimen/Cairo)** (OFL) | Arabic & Latin typography |
+
+---
+
+### 📄 License & Copyright | حقوق الملكية الفكرية
+
+**Copyright © 2026 Eng. Dalia Alkilani (م. داليا الكيلاني) — All Rights Reserved.**
+
+جميع حقوق الملكية الفكرية لهذا المشروع (الكود المصدري، منطق اللعبة، التصميم، كود الأردوينو، والملفات التوثيقية) محفوظة بالكامل للمطوّرة **م. داليا الكيلاني**. يُمنع نسخ أو تعديل أو إعادة نشر أو استخدام أي جزء من المشروع دون إذن خطي مسبق. راجع ملف [LICENSE](LICENSE) للتفاصيل.
+
+All original source code, assets, design, Arduino firmware, and documentation in this repository are the exclusive intellectual property of **Eng. Dalia Alkilani**. Unauthorized copying, modification, redistribution, or use without prior written permission is prohibited. See [LICENSE](LICENSE) for full details.
 
 ---
 

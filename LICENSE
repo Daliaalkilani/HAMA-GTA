@@ -1,0 +1,22 @@
+Copyright (c) 2026 Eng. Dalia Alkilani (م. داليا الكيلاني)
+All Rights Reserved.
+
+This project ("Hama Sky / سماء حماة"), including all original source code,
+3D game logic, visual assets, UI/UX design, Arduino firmware, and documentation,
+is the exclusive intellectual property of Eng. Dalia Alkilani.
+
+Unauthorized copying, reproduction, modification, distribution, publication,
+or commercial/non-commercial use of this software or any of its original
+components, in whole or in part, is strictly prohibited without prior written
+permission from the copyright holder.
+
+Contact:
+  Email:    daliaalkelani@gmail.com
+  GitHub:   https://github.com/Daliaalkilani
+  LinkedIn: https://www.linkedin.com/in/dalia-al-kilani/
+
+--------------------------------------------------------------------------------
+Third-Party Notices:
+- three.js (js/lib/three.js): Licensed under the MIT License.
+- OpenStreetMap map data (js/data/hama-data.js): © OpenStreetMap contributors (ODbL).
+- Cairo Font (assets/fonts/): Licensed under the SIL Open Font License (OFL).
