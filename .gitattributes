@@ -1,0 +1,5 @@
+# keep GitHub's language stats on our own code
+js/lib/** linguist-vendored
+js/data/** linguist-generated
+*.woff2 binary
+*.png binary
